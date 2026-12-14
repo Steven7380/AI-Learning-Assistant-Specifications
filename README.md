@@ -13,7 +13,9 @@ Public distribution repository for experimental AI Learning Assistant specificat
 
 - [S01 Tutor Specifications v0.2](tutor-system/S01-Tutor-Specifications.md)
 
-S02 Project Activation and other Tutor distribution files are not yet published here. This is not a complete Tutor activation package.
+- [S02 Project Activation v0.2](tutor-system/S02-Project-Activation.md)
+
+Start Tutor discovery at [Tutor manifest v0.1](tutor-system/MANIFEST.md). Start ICC discovery at [Context Construction manifest v0.1](context-construction/MANIFEST.md). Both packages are experimental; other distribution files are not yet published.
 
 ## Retrieval and versioning
 
