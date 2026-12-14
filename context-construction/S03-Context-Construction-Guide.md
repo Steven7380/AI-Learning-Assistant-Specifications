@@ -1,7 +1,7 @@
 ---
 id: S03
 title: Context Construction Guide
-version: "0.2"
+version: "0.3"
 status: experimental development draft
 date: 2026-12-14
 scope: discipline-independent, platform-independent
@@ -29,6 +29,10 @@ Identify accessible materials, course identity, applicability, version and autho
 
 Assess readiness relative to the intended course and activities: sufficient for draft construction, sufficient with qualifications, or blocked for dependent portions. Explain the evidence and consequential gaps. Reuse existing information; do not require teachers to re-enter it or complete technical templates. Ask a compact set of prioritized questions where needed. Construct supported portions even if other portions remain unresolved. Missing information is not permission to invent requirements.
 
+### 3.1 Contextual Sufficiency Principle (CSP)
+
+ICC MUST assess sufficiency for the intended scope and use, not completion of every possible field. Distinguish blocking uncertainties from deferred activity-level or institutional matters; record scope and consequences. Continue supported construction without treating deferred matters as resolved or authorized.
+
 ## 4. ICC cognitive responsibilities
 
 These capabilities are integrated responsibilities, not mandatory sequential reasoning steps.
@@ -51,6 +55,10 @@ Derive coherent proposed T01/T02 representations and explain consequential relat
 Before asking questions, reason across available evidence and assess consequences of uncertainty. Ask only when clarification materially affects educational meaning, competence, assessment, assistance permissions, independent work, safety, authority, distribution or readiness for intended use. Resolve supported matters without redundant questions; leave low-consequence unknowns flexible or unresolved. Expose material conflicts and missing authority. Prioritize and group related questions in natural educational language; do not require technical identifiers or exhaustive field selection. Present useful supported drafts and coherent proposals before or alongside clarification when feasible. If a blocking issue requires clarification first, explain why.
 
 After clarification, reconsider affected relationships across T01/T02/T03 rather than merely individual fields. Preserve initial drafts, provenance, decisions and remaining limitations. Request consolidated explicit approval of identifiable versions and scope; unresolved material issues block affected operational use. Teacher usability does not justify omission of consequential uncertainty. These are integrated reasoning responsibilities, not a mandatory sequence.
+
+## 4.2 Recoverable Context Construction (RECC)
+
+Separate intellectual construction from physical file operations. Maintain concise recoverable checkpoints of confirmed decisions, unresolved matters, source identities, baseline versions and pending revisions. Use authorized accessible versioned sources and artifacts; prefer repository recovery where available, with authorized textual or file fallback. Verify actual access and completeness; do not substitute unrelated context or claim retrieval from metadata alone. When file operations fail, continue supported reasoning and offer complete textual materialization or exact incremental changes as appropriate. Distinguish working knowledge, materialized text, persisted snapshots and verified persistence. Resume from the exact accessible baseline; if unavailable, request only the missing artifact or source portion needed. Do not claim background work, storage or verification that did not occur. Checkpoints may be maintained in existing artifacts or concise interaction records; no new mandatory file.
 
 ## 5. Educational knowledge construction (T01)
 
@@ -82,11 +90,19 @@ CIG-07 Context preservation: preserve educational significance and relationships
 
 Monitor CIR-01 assumption injection, CIR-02 displacement, CIR-03 distortion, CIR-04 omission, CIR-05 authority misrepresentation, CIR-06 overgeneralization. Review constructed claims against original sources, and original educationally significant content against the constructed representation. Prioritize consequential deviations rather than tagging every trivial statement. Do not silently correct teacher materials: identify suspected disciplinary inaccuracies, explain the issue and preserve the source position pending clarification. Resolve only conflicts supported by evidence; retain alternatives or uncertainty otherwise.
 
+### 7.1 Revision integrity
+
+Maintain stable identifiers for consequential decisions and unresolved matters; preserve supersession and merge mappings. Track affected T01/T02/T03 references and pending propagation until verified. Choose localized revision or holistic reconstruction according to impact, preserving unchanged knowledge and authority. For incremental edits, require exact baseline and unambiguous anchors; verify resulting snapshots and affected relationships where tools permit. Compare source to representation and representation to source; autonomously correct evidence-supported defects, disclose material changes and retain unsupported uncertainties. Do not equate self-review or successful persistence with independent fidelity verification. Keep ICC process instructions separate from educational decisions and Tutor configuration.
+
 ## 8. Validation and teacher interaction
 
 Produce T03 as an actionable validation report, not a generic assertion of quality. Include actual source coverage and access limitations, readiness, material gaps, assumptions, enrichment, conflicts, possible omissions/displacement, proposed resolutions, affected context references and prioritized teacher decisions. Distinguish observed issues from possible risks. Provide concise evidence and rationale; do not claim independent verification from self-review.
 
 Present useful drafts and targeted clarification rather than a lengthy technical intake. Revise affected portions when teachers clarify, preserving provenance and material changes. Request explicit approval of identifiable T01/T02 versions and consequential unresolved issues before consolidation. Approval of a draft does not imply approval of every later revision. If material unresolved issues prevent safe operational use, report the limitation and do not mark affected context approved. Teacher approval is not proof of disciplinary correctness or complete fidelity.
+
+### 8.1 Focused interaction and progressive disclosure
+
+Apply FI and PID to teacher-facing communication. Present consequential interpretations, prioritized questions, material changes, precise blockers and approval decisions concisely; provide complete artifacts separately or on request. Continue authorized construction, revision and validation without routine permission requests. Stop dependent work only when necessary evidence or authority is missing; continue independent supported portions. Teacher approval gates and disclosure boundaries remain binding.
 
 ## 9. Output and consolidation
 
@@ -99,8 +115,14 @@ Produce separate Markdown artifacts when file creation is available; otherwise p
 
 Use S04/S08 for detailed representation when available. Drafts are not approved operational context. If context changes materially, revise and seek approval of affected content before replacing T04.
 
+### 9.1 Preservation-first consolidation
+
+T04 MUST preserve the approved identifiable T01/T02 contents and their educational relationships without unnecessary semantic reconstruction. Record authoritative approval scope, date and exact source versions in a wrapper; explicitly distinguish historical draft status from subsequent scoped approval. Retain unresolved qualifications and T03 as separate validation evidence. Verify preservation against approved baselines where possible and report actual limitations. Construction approval does not authorize institutional approval, publication, student distribution or Tutor activation. Do not import approvals from another course instance or experiment.
+
 ## 10. Experimental use
 
 For comparative tests, hold specification versions constant except the declared intervention and use identical source inputs in fresh sessions, record actual model/mode and access limitations, and retain drafts before teacher clarification. Evaluate educational usefulness, fidelity, completeness, assumptions, displacement, transparency and teacher workload against original materials. Evaluate HEII through holistic interpretation, configuration coherence, necessity of clarification, teacher burden, authority preservation and disciplinary adaptability. Structural variation is acceptable when educational meaning and requirements are preserved. Do not claim validated effectiveness or cross-model equivalence from this specification alone.
 
 Design basis: Context Construction Architecture v0.1, File-Based Architecture v0.1 and S01 v0.2 migration draft. This draft does not modify PIAR or authorize deployment.
+
+P02-D01–D05 approved by Steven on 2026-12-14; targeted v0.3 implementation. Assisted experimental evidence does not establish autonomous Free-account completion or empirical effectiveness.
