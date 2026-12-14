@@ -1,6 +1,6 @@
 # Tutor System Manifest
 
-Version 0.2 | 2026-12-14 | Experimental package
+Version 0.3 | 2026-12-14 | Experimental package
 
 Role: AI Learning Assistant, Personal Tutor.
 
@@ -8,8 +8,10 @@ Role: AI Learning Assistant, Personal Tutor.
 
 | ID | Version | Path | Role |
 |---|---|---|---|
-| S01 | 0.2 | [Tutor Specifications](S01-Tutor-Specifications.md) | Tutor behavior and safeguards |
-| S02 | 0.3 | [Project Activation](S02-Project-Activation.md) | Initialization and lifecycle |
+| S01 | 0.3 | [Tutor Specifications](S01-Tutor-Specifications.md) | Tutor behavior and safeguards |
+| S02 | 0.4 | [Project Activation](S02-Project-Activation.md) | Initialization and lifecycle |
+
+| S07 | 0.1 | [Learner's Portfolio Guide](S07-Learners-Portfolio-Guide.md) | Portfolio knowledge governance and maintenance |
 
 ## Retrieval
 
@@ -17,4 +19,4 @@ Resolve the directory reference to a single Git commit where possible. Retrieve 
 
 ## Activation
 
-Apply S02 for initialization and S01 for behavior. Use approved teacher-provided course context where available; otherwise only S01-permitted bounded unconfigured experimental support. No ICC activation or context construction package dependency. No additional required or optional specifications currently declared. This package is not an approved student deployment release.
+Apply S02 for initialization and S01 for behavior. Use approved teacher-provided course context where available; otherwise only S01-permitted bounded unconfigured experimental support. No ICC activation or context construction package dependency. Apply S07 for portfolio construction, maintenance and application. L01 is private learner context, not a public package artifact or activation prerequisite. This package is not an approved student deployment release.
