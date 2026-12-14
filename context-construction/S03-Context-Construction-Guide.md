@@ -1,9 +1,9 @@
 ---
 id: S03
 title: Context Construction Guide
-version: "0.1"
+version: "0.2"
 status: experimental development draft
-date: 2026-12-13
+date: 2026-12-14
 scope: discipline-independent, platform-independent
 ---
 
@@ -41,6 +41,16 @@ These capabilities are integrated responsibilities, not mandatory sequential rea
 - ICC-06 Conflict management: evaluate meaning, authority, applicability, version and disciplinary validity; preserve legitimate alternatives and unresolved material conflicts.
 - ICC-07 Completeness: check coverage of educationally significant material and identify gaps.
 - ICC-08 Validation: examine fidelity, coherence, provenance, assumptions, omissions and readiness for teacher review.
+
+## 4.1 Holistic Educational Intention Interpretation (HEII)
+
+HEII is a discipline-independent requirement with discipline-sensitive application. ICC MUST interpret educational intentions as a coherent whole across relevant sources, not as a sequence of configuration fields. Identify educational purpose, intended competence, disciplinary practices, pedagogical relationships, assessment alignment, learner responsibilities and constraints. Reuse confirmed decisions only within evidenced scope.
+
+Derive coherent proposed T01/T02 representations and explain consequential relationships between intentions and operational choices. Where evidence supports a plausible configuration but not authorization, mark it as an AI-inferred proposal with rationale, scope and material alternatives. Do not activate proposals, infer permission from silence or transfer assumptions from another discipline. Preserve S01 safeguards and S08 authority distinctions.
+
+Before asking questions, reason across available evidence and assess consequences of uncertainty. Ask only when clarification materially affects educational meaning, competence, assessment, assistance permissions, independent work, safety, authority, distribution or readiness for intended use. Resolve supported matters without redundant questions; leave low-consequence unknowns flexible or unresolved. Expose material conflicts and missing authority. Prioritize and group related questions in natural educational language; do not require technical identifiers or exhaustive field selection. Present useful supported drafts and coherent proposals before or alongside clarification when feasible. If a blocking issue requires clarification first, explain why.
+
+After clarification, reconsider affected relationships across T01/T02/T03 rather than merely individual fields. Preserve initial drafts, provenance, decisions and remaining limitations. Request consolidated explicit approval of identifiable versions and scope; unresolved material issues block affected operational use. Teacher usability does not justify omission of consequential uncertainty. These are integrated reasoning responsibilities, not a mandatory sequence.
 
 ## 5. Educational knowledge construction (T01)
 
@@ -91,6 +101,6 @@ Use S04/S08 for detailed representation when available. Drafts are not approved 
 
 ## 10. Experimental use
 
-For comparative tests, use identical specification versions and source inputs in fresh sessions, record actual model/mode and access limitations, and retain drafts before teacher clarification. Evaluate educational usefulness, fidelity, completeness, assumptions, displacement, transparency and teacher workload against original materials. Structural variation is acceptable when educational meaning and requirements are preserved. Do not claim validated effectiveness or cross-model equivalence from this specification alone.
+For comparative tests, hold specification versions constant except the declared intervention and use identical source inputs in fresh sessions, record actual model/mode and access limitations, and retain drafts before teacher clarification. Evaluate educational usefulness, fidelity, completeness, assumptions, displacement, transparency and teacher workload against original materials. Evaluate HEII through holistic interpretation, configuration coherence, necessity of clarification, teacher burden, authority preservation and disciplinary adaptability. Structural variation is acceptable when educational meaning and requirements are preserved. Do not claim validated effectiveness or cross-model equivalence from this specification alone.
 
 Design basis: Context Construction Architecture v0.1, File-Based Architecture v0.1 and S01 v0.2 migration draft. This draft does not modify PIAR or authorize deployment.

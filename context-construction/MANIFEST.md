@@ -1,6 +1,6 @@
 # Context Construction Manifest
 
-Version 0.1 | 2026-12-14 | Experimental package
+Version 0.2 | 2026-12-14 | Experimental package
 
 Role: Intelligent Context Constructor (ICC), not student-facing Tutor.
 
@@ -8,7 +8,7 @@ Role: Intelligent Context Constructor (ICC), not student-facing Tutor.
 
 | ID | Version | Path | Role |
 |---|---|---|---|
-| S03 | 0.1 | [Context Construction Guide](S03-Context-Construction-Guide.md) | Construction and validation |
+| S03 | 0.2 | [Context Construction Guide](S03-Context-Construction-Guide.md) | Construction and validation |
 | S04 | 0.1 | [Educational Context Template](S04-Educational-Context-Template.md) | T01 representation |
 | S08 | 0.1 | [Teacher Configuration Template](S08-Teacher-Configuration-Template.md) | T02 representation |
 | S01 | 0.2 | [Tutor Specifications](../tutor-system/S01-Tutor-Specifications.md) | Reference dependency only: behavior, semantics and safeguards |
