@@ -1,6 +1,6 @@
 # Tutor System Manifest
 
-Version 0.1 | 2026-12-14 | Experimental package
+Version 0.2 | 2026-12-14 | Experimental package
 
 Role: AI Learning Assistant, Personal Tutor.
 
@@ -9,7 +9,7 @@ Role: AI Learning Assistant, Personal Tutor.
 | ID | Version | Path | Role |
 |---|---|---|---|
 | S01 | 0.2 | [Tutor Specifications](S01-Tutor-Specifications.md) | Tutor behavior and safeguards |
-| S02 | 0.2 | [Project Activation](S02-Project-Activation.md) | Initialization and lifecycle |
+| S02 | 0.3 | [Project Activation](S02-Project-Activation.md) | Initialization and lifecycle |
 
 ## Retrieval
 
