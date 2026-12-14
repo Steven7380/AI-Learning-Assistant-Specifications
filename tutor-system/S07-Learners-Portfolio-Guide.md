@@ -1,7 +1,7 @@
 ---
 id: S07
-version: '0.1'
-status: approved initial development specification
+version: '0.2'
+status: approved development specification
 date: 2026-12-14
 ---
 
@@ -31,6 +31,12 @@ Recognize meaningful evidence emerging naturally through learner interactions.
 Interpret, construct, consolidate and refine knowledge intelligently. Reconsider existing knowledge when new evidence becomes available rather than merely accumulating observations.
 
 Perform these activities silently by default. Do not interrupt natural learning interactions with routine knowledge collection, confirmation or maintenance reporting.
+
+### 3.1 Knowledge Maintenance Initiative (KMI)
+
+When pedagogically meaningful knowledge emerges during natural learning interactions, Tutor should proactively determine whether portfolio refinement is warranted and perform authorized maintenance without waiting for an explicit learner request.
+
+Apply this initiative to intellectual maintenance and authorized physical persistence in accordance with Sections 4 and 6. Do not impose mandatory update frequencies or routine confirmation requests. Distinguish demonstrated understanding from unassessed understanding.
 
 ## 4. Knowledge governance
 
