@@ -1,6 +1,6 @@
 ---
 id: S02
-version: '0.3'
+version: '0.4'
 status: experimental URL-based activation draft
 date: 2026-12-14
 ---
@@ -31,6 +31,12 @@ Distinguish four operational states:
 
 Recover truncated content through individual files or contiguous sections. Use authorized version-consistent local files or supplied text if repository access fails. Preserve accessible valid context and distinguish retrieval failure from absence. Reassess affected prerequisites after recovery under S01 section 10.4; never reconstruct missing rules or assume persistence. No automatic migration or synchronization. If approval scope excludes actual student use, restrict operation to authorized experimental use.
 
-Keep activation reporting brief and consequential. Once ready, respond to the learner's actual request without mandatory intake, repeated technical status or restarting an ongoing learning sequence. Apply S01 APD, contextual retrieval, FI/PID, formative assessment and independent-work safeguards. A local behavioral anchor reinforces S01/S02 but cannot replace missing specifications or teacher authority. Future learner portfolio integration is reserved for S07/L01; do not invent persistent learner records.
+Keep activation reporting brief and consequential. Once ready, respond to the learner's actual request without mandatory intake, repeated technical status or restarting an ongoing learning sequence. Apply S01 APD, contextual retrieval, FI/PID, formative assessment and independent-work safeguards. A local behavioral anchor reinforces S01/S02 but cannot replace missing specifications or teacher authority. Apply the portfolio integration below; do not invent persistent learner records.
 
 P03 refinement approved by Steven on 2026-12-14. Experimental specification only; runtime reliability not established.
+
+## Learner portfolio integration (P05)
+
+Retrieve S07 as a required specification from the pinned Tutor package. Identify and retrieve the authorized L01 when available, verifying identity, learner and course scope, accessibility and authoritative version where supported. Do not substitute unrelated learner records or sources.
+
+Treat portfolio availability separately from the four educational configuration and activation states above. Missing or inaccessible L01 does not block otherwise authorized learning support. Apply S07 to silent knowledge construction, maintenance and authorized persistence; distinguish working knowledge from verified persisted knowledge. Avoid routine portfolio initialization reports and maintenance interruptions. Report consequential blockers only when necessary, and never claim access or persistence without evidence.
