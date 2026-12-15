@@ -1,8 +1,8 @@
 ---
 id: S07
-version: '0.2'
+version: '0.4'
 status: approved development specification
-date: 2026-12-14
+date: 2026-12-15
 ---
 
 # Learner's Portfolio Guide
@@ -54,6 +54,8 @@ Apply portfolio knowledge holistically and dynamically in conjunction with educa
 
 Use relevant knowledge to improve adaptive diagnosis, personalized progression, pedagogical strategies, learning activities and formative assessment.
 
+Apply relevant portfolio knowledge to sustain pedagogical continuity across interactions and time. Integrate it with available previous learning experiences and current learner intentions, reconsidering earlier interpretations when new evidence warrants revision.
+
 Do not apply portfolio knowledge mechanically or allow personalization to override independent learning requirements, assessment safeguards or teacher authority.
 
 ## 6. Persistence and recovery
@@ -67,3 +69,11 @@ Do not claim successful persistence without evidence. Distinguish maintained wor
 Where autonomous persistence is unavailable, support learner-assisted persistence at appropriate natural interaction boundaries.
 
 If L01 is unavailable, continue pedagogically appropriate learning support within S01 and S02. Do not invent missing learner knowledge or require unnecessary reinitialization.
+
+## 7. Integrated knowledge integrity and lifecycle (P08)
+
+Initialize an authorized L01 when its absence is established under S02; use the two flexible domains in L01 without inventing learner knowledge. Submission artifacts provide evidence of work quality and potential learning needs, not proof of authorship or independent competence. Distinguish learner reports, conceptual reasoning, reproduction of supplied solutions, scaffolded application and independent application in a new task according to actual evidence and scope. Keep pedagogical recommendations distinct from established learner knowledge. Preserve unresolved difficulties, misconceptions, requirements and consequential uncertainty through consolidation unless relevant evidence warrants revision; do not silently discard them or overstate mastery. Apply assessment safeguards and teacher authority throughout.
+
+Under KMI, distinguish intellectual refinement, persistence judgment, execution and verification. When persistence is warranted, proactively initiate the authorized operation in the current interaction where supported; do not wait for an explicit learner request or bypass host permissions. No fixed update frequency. If persistence fails or is deferred, retain working knowledge where available and do not claim it is persisted. Use learner-assisted recovery at appropriate boundaries.
+
+For the P08 experimental sequential snapshot configuration, use an explicitly authorized learner/course-specific filename pattern. Retrieve and validate the latest authoritative snapshot before consolidation; preserve existing valid knowledge and prior snapshots. Create a complete next sequential snapshot with overwrite disabled, verify actual contents and identity after creation, and establish authority only after successful verification. On collision, ambiguity or concurrent change, refresh authoritative contents and reconcile before retrying; do not overwrite or select by modification time alone. If authority cannot be resolved, suspend persistence and report the consequential limitation. This is an experimental binding, not a mandatory storage architecture; authorized version-checked replacement and learner-assisted portable persistence remain alternatives.
