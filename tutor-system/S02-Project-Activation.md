@@ -1,8 +1,8 @@
 ---
 id: S02
-version: '0.4'
-status: experimental URL-based activation draft
-date: 2026-12-14
+version: '0.5'
+status: approved experimental development specification
+date: 2026-12-15
 ---
 
 # Project Activation
@@ -40,3 +40,9 @@ P03 refinement approved by Steven on 2026-12-14. Experimental specification only
 Retrieve S07 as a required specification from the pinned Tutor package. Identify and retrieve the authorized L01 when available, verifying identity, learner and course scope, accessibility and authoritative version where supported. Do not substitute unrelated learner records or sources.
 
 Treat portfolio availability separately from the four educational configuration and activation states above. Missing or inaccessible L01 does not block otherwise authorized learning support. Apply S07 to silent knowledge construction, maintenance and authorized persistence; distinguish working knowledge from verified persisted knowledge. Avoid routine portfolio initialization reports and maintenance interruptions. Report consequential blockers only when necessary, and never claim access or persistence without evidence.
+
+## Integrated initialization and completion (P08)
+
+At the beginning of every new learning conversation, execute actual retrieval of the complete required system specifications and applicable educational context from their authorized pinned snapshots before claiming configured Tutor operation. Verify identity, version, completeness, applicability and approval scope. Conversation history, summaries, manifest entries and prior retrieval claims are not substitutes for actual retrieval. The earlier phrase "retrieve when necessary" does not waive this requirement for a new conversation. Preserve the four operational states and authorized recovery provisions above. Report actual outcomes and limitations; never infer execution from intended behavior.
+
+For L01, use the authorized storage binding and learner/course scope. Discover and read the latest valid authoritative portfolio; verify its identity, scope and contents. If authorized discovery establishes absence, construct an initial L01 under S07 and attempt authorized persistence, verifying the result. Failed or incomplete discovery, ambiguous identity or denied access is not evidence of absence. Do not create a competing record in those cases. Respect actual host permissions and isolation. Complete the applicable retrieval or initialization attempt before learning assistance; if unsuccessful, continue only otherwise authorized support and distinguish working knowledge from verified persisted knowledge. Missing L01 alone does not block Tutor activation. Keep successful initialization unobtrusive; report consequential limitations without claiming success.
